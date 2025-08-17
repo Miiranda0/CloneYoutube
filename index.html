@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Clone</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #000;
+    }
+
+    /* Cabeçalho */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+      background-color: #fff;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .logo img {
+      height: 25px;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      overflow: hidden;
+      width: 400px;
+    }
+
+    .search-box input {
+      border: none;
+      padding: 8px;
+      width: 100%;
+      outline: none;
+    }
+
+    .search-box button {
+      background: #f0f0f0;
+      border: none;
+      padding: 8px 15px;
+      cursor: pointer;
+    }
+
+    /* Container principal */
+    main {
+      display: flex;
+      padding: 20px;
+    }
+
+    /* Vídeo principal */
+    .video-container {
+      flex: 3;
+    }
+
+    .video {
+      width: 100%;
+      height: 400px;
+      border-radius: 8px;
+      overflow: hidden;
+      background-color: #000;
+    }
+
+    .video img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .video-title {
+      margin-top: 10px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    /* Novas classes para a descrição do vídeo */
+    .video-details {
+      margin-top: 10px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .video-details .channel-info {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .video-details .channel-info .channel-profile {
+      display: flex;
+      align-items: center;
+    }
+
+    .video-details .channel-info .channel-profile img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .video-details .channel-info .channel-profile .channel-name {
+      font-weight: bold;
+    }
+
+    .video-details .channel-info .subscribe-btn {
+      background-color: #c00;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    
+    .video-details .video-stats {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #555;
+    }
+    
+    .video-details .video-stats span {
+      margin-right: 15px;
+    }
+
+    .video-details .video-stats .like-btn {
+      cursor: pointer;
+    }
+
+    /* Sidebar lateral */
+    .sidebar {
+      flex: 1;
+      margin-left: 20px;
+    }
+
+    .video-card {
+      display: flex;
+      margin-bottom: 15px;
+      cursor: pointer;
+    }
+
+    .video-card img {
+      width: 150px;
+      height: 90px;
+      object-fit: cover;
+      margin-right: 10px;
+      border-radius: 5px;
+    }
+
+    .video-info {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .video-info h4 {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 5px;
+      line-height: 1.2em;
+    }
+
+    .video-info p {
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="YouTube">
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Pesquisar">
+      <button>🔍</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="video-container">
+      <div class="video">
+        <img src="Assets/img5.png" alt="Vídeo em reprodução">
+      </div>
+      <div class="video-title">Aprenda Python do Zero em 2025</div>
+      
+      <div class="video-details">
+        <div class="channel-info">
+          <div class="channel-profile">
+            
+            <div>
+              <p class="channel-name">DIO</p>
+              <p>613 mil inscritos</p>
+            </div>
+          </div>
+          <button class="subscribe-btn">INSCREVA-SE</button>
+        </div>
+        <div class="video-stats">
+          <span>2.418 visualizações • Transmitido ao vivo em 23 ago. de 2022</span>
+        </div>
+        <div class="video-description">
+          <p>Inicie uma aventura imersiva no mundo do Front-end com HTML e CSS. Para isso, criaremos uma landing page com a temática da série Stranger Things, a qual contará com a implementação de um theme switcher (light e dark) para explorarmos os mistérios do mundo invertido.</p>
+        </div>
+      </div>
+      
+    </div>
+
+    <aside class="sidebar">
+
+      <div class="video-card">
+        <img src="Assets/img3.jpeg" alt="thumb">
+        <div class="video-info">
+          <h4>Introdução ao HTML e CSS</h4>
+          <p>3,2 mil visualizações • há 2 dias</p>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <img src="Assets/img4.jpeg" alt="thumb">
+        <div class="video-info">
+          <h4>JavaScript para Iniciantes</h4>
+          <p>4,1 mil visualizações • há 1 dia</p>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <img src="Assets/img1.jpeg" alt="thumb">
+        <div class="video-info">
+          <h4>Machine Learning Básico</h4>
+          <p>2,8 mil visualizações • há 3 dias</p>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <img src="Assets/img2.jpeg" alt="thumb">
+        <div class="video-info">
+          <h4>Python Avançado: Dicas e Truques</h4>
+          <p>1,9 mil visualizações • há 4 dias</p>
+        </div>
+      </div>
+
+    </aside>
+  </main>
+
+</body>
+</html>
